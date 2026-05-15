@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mario Saber - Portfolio</title>
+    <title>Mario Saber</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23000'/><rect x='15' y='15' width='70' height='70' rx='15' fill='%23cc0000'/><text x='50' y='68' font-family='monospace' font-size='42' font-weight='bold' fill='%23000' text-anchor='middle'>MS</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <style>
@@ -33,7 +34,7 @@
             background: linear-gradient(90deg, #ff0000, #ffcc00, #ff0000);
             z-index: 10002;
             transition: width 0.1s linear;
-            box-shadow: 0 0 10px rgba(255,0,0,0.5);
+            box-shadow: 0 0 8px rgba(255,0,0,0.3);
         }
 
         body::after {
@@ -105,7 +106,7 @@
             color: #ff0000;
             font-size: 14px;
             transition: left 0.1s;
-            filter: drop-shadow(0 0 5px #ff0000);
+            filter: drop-shadow(0 0 4px #ff0000);
         }
 
         #musicToggle {
@@ -128,7 +129,7 @@
         #musicToggle:hover {
             background: #fff;
             color: #000;
-            box-shadow: 0 0 15px rgba(255,255,255,0.5);
+            box-shadow: 0 0 12px rgba(255,255,255,0.4);
         }
         #musicToggle.muted {
             opacity: 0.5;
@@ -162,7 +163,7 @@
         #backToTop:hover {
             background: #ffd700;
             color: #000;
-            box-shadow: 0 0 20px #ffd700;
+            box-shadow: 0 0 15px #ffd700;
             transform: translateY(-5px);
         }
         .up-arrow {
@@ -212,7 +213,7 @@
         .game-over-text {
             font-size: clamp(2rem, 8vw, 4rem);
             color: #ff0000;
-            text-shadow: 0 0 30px #ff0000, 0 0 60px #ff0000;
+            text-shadow: 0 0 25px #ff0000, 0 0 50px #ff0000;
             margin-bottom: 2rem;
             animation: gameOverPulse 1s ease-in-out infinite;
         }
@@ -255,7 +256,7 @@
         .error-btn:hover {
             background: #ff0000;
             color: #000;
-            box-shadow: 0 0 25px #ff0000;
+            box-shadow: 0 0 20px #ff0000;
         }
         .error-btn.continue {
             border-color: #ffd700;
@@ -264,7 +265,7 @@
         .error-btn.continue:hover {
             background: #ffd700;
             color: #000;
-            box-shadow: 0 0 25px #ffd700;
+            box-shadow: 0 0 20px #ffd700;
         }
 
         .fade-section {
@@ -288,8 +289,8 @@
         }
 
         @keyframes glowPulse {
-            0%, 100% { filter: drop-shadow(0 0 8px currentColor) drop-shadow(0 0 15px currentColor); }
-            50% { filter: drop-shadow(0 0 12px currentColor) drop-shadow(0 0 25px currentColor); }
+            0%, 100% { filter: drop-shadow(0 0 6px currentColor) drop-shadow(0 0 12px currentColor); }
+            50% { filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 20px currentColor); }
         }
 
         #snowfall {
@@ -334,7 +335,7 @@
             height: min(140px, 30vw);
             border-radius: 50%;
             border: 4px solid #fff;
-            box-shadow: 0 0 25px #7ec8ff, 0 0 50px #3f8ab3;
+            box-shadow: 0 0 20px rgba(126,200,255,0.5), 0 0 40px rgba(63,138,179,0.4);
             overflow: hidden;
             margin-bottom: 1.5rem;
             z-index: 3;
@@ -342,8 +343,8 @@
             animation: pulse-glow 3s ease-in-out infinite;
         }
         @keyframes pulse-glow {
-            0%, 100% { box-shadow: 0 0 20px #7ec8ff, 0 0 40px #3f8ab3; }
-            50% { box-shadow: 0 0 35px #fff, 0 0 65px #5fa3d1; }
+            0%, 100% { box-shadow: 0 0 18px rgba(126,200,255,0.5), 0 0 35px rgba(63,138,179,0.4); }
+            50% { box-shadow: 0 0 30px rgba(255,255,255,0.6), 0 0 55px rgba(95,163,209,0.5); }
         }
         .avatar-circle img { 
             width: 100%; 
@@ -354,7 +355,7 @@
         .save-star {
             font-size: clamp(1.2rem, 4vw, 1.8rem);
             color: #fff700;
-            filter: drop-shadow(0 0 15px #fff700) drop-shadow(0 0 30px #ffaa00);
+            filter: drop-shadow(0 0 12px rgba(255,247,0,0.7)) drop-shadow(0 0 25px rgba(255,170,0,0.5));
             margin-bottom: 0.5rem;
             z-index: 3;
             animation: spin 4s linear infinite;
@@ -363,14 +364,14 @@
         }
         .save-star:hover {
             transform: scale(1.2);
-            filter: drop-shadow(0 0 25px #fff700) drop-shadow(0 0 45px #ffaa00);
+            filter: drop-shadow(0 0 20px rgba(255,247,0,0.8)) drop-shadow(0 0 40px rgba(255,170,0,0.6));
         }
         @keyframes spin { 100% { transform: rotate(360deg); } }
         
         .name {
             font-size: clamp(1.2rem, 5vw, 2.2rem);
             color: #fff;
-            filter: drop-shadow(0 0 10px #7ec8ff) drop-shadow(0 0 20px #3f8ab3);
+            filter: drop-shadow(0 0 8px rgba(126,200,255,0.6)) drop-shadow(0 0 18px rgba(63,138,179,0.4));
             margin-bottom: 0.5rem;
             z-index: 3;
             letter-spacing: 2px;
@@ -393,17 +394,21 @@
             color: #fff;
             z-index: 3;
             position: relative;
-            box-shadow: inset 0 0 25px rgba(255,255,255,0.15), 0 0 20px rgba(160,214,255,0.3);
+            box-shadow: inset 0 0 20px rgba(255,255,255,0.1), 0 0 15px rgba(160,214,255,0.2);
             text-align: left;
         }
-        .dialogue-box::before {
-            content: "❤️";
+        .dialogue-box .heart-sprite {
             position: absolute;
-            top: 10px;
-            left: 10px;
-            color: #ff0000;
-            font-size: 0.8rem;
+            top: 16px;
+            left: 12px;
+            width: 18px;
+            height: 18px;
             animation: float 3s ease-in-out infinite;
+        }
+        .dialogue-box .heart-sprite img {
+            width: 100%;
+            height: 100%;
+            image-rendering: pixelated;
         }
         .dialogue-box::after {
             content: "";
@@ -453,7 +458,7 @@
             z-index: 2;
         }
         .ruins-header .typewriter-container {
-            filter: drop-shadow(0 0 10px #b89ddb) drop-shadow(0 0 25px rgba(184,157,219,0.5));
+            filter: drop-shadow(0 0 8px rgba(184,157,219,0.6)) drop-shadow(0 0 20px rgba(184,157,219,0.3));
         }
         .exp-container { width: 100%; max-width: 750px; z-index: 2; padding: 0 1rem; }
         .exp-entry {
@@ -465,12 +470,12 @@
             color: #ede4ff;
             font-size: clamp(0.45rem, 1.5vw, 0.65rem);
             line-height: 2;
-            box-shadow: 0 0 25px rgba(127,107,160,0.4);
+            box-shadow: 0 0 20px rgba(127,107,160,0.3);
             transition: transform 0.3s, box-shadow 0.3s;
         }
         .exp-entry:hover {
             transform: translateX(5px);
-            box-shadow: 0 0 35px rgba(184,157,219,0.6);
+            box-shadow: 0 0 30px rgba(184,157,219,0.5);
         }
         .exp-entry::before {
             content: "✦";
@@ -479,7 +484,7 @@
             top: 1rem;
             color: #ffd966;
             font-size: 1.2rem;
-            filter: drop-shadow(0 0 5px #ffd966);
+            filter: drop-shadow(0 0 4px rgba(255,217,102,0.7));
         }
         .exp-title {
             font-size: clamp(0.55rem, 1.8vw, 0.8rem);
@@ -504,7 +509,7 @@
         .fight-box-header {
             font-size: clamp(1.2rem, 4vw, 2rem);
             color: #fff;
-            filter: drop-shadow(0 0 10px #fff) drop-shadow(0 0 20px rgba(255,255,255,0.5));
+            filter: drop-shadow(0 0 8px rgba(255,255,255,0.7)) drop-shadow(0 0 16px rgba(255,255,255,0.3));
             margin-bottom: 2.5rem;
             letter-spacing: 4px;
         }
@@ -532,7 +537,7 @@
         .skill-tab.active {
             background: #ffcc00;
             color: #000;
-            box-shadow: 0 0 15px #ffcc00;
+            box-shadow: 0 0 12px rgba(255,204,0,0.6);
         }
 
         .skills-container {
@@ -541,7 +546,7 @@
             border: 4px double #fff;
             padding: clamp(1.5rem, 4vw, 2.5rem);
             background: #000;
-            box-shadow: inset 0 0 30px rgba(255,255,255,0.1), 0 0 20px rgba(255,255,255,0.1);
+            box-shadow: inset 0 0 25px rgba(255,255,255,0.08), 0 0 15px rgba(255,255,255,0.08);
         }
 
         .skills-grid {
@@ -568,7 +573,7 @@
         }
         .skill-tag:hover {
             border-color: #ffcc00;
-            box-shadow: 0 0 15px rgba(255,204,0,0.5);
+            box-shadow: 0 0 12px rgba(255,204,0,0.4);
             color: #ffcc00;
             transform: translateY(-3px);
         }
@@ -623,7 +628,7 @@
             letter-spacing: 4px;
         }
         .hotland-header .typewriter-container {
-            filter: drop-shadow(0 0 10px #ff4400) drop-shadow(0 0 25px #ff6600);
+            filter: drop-shadow(0 0 8px rgba(255,68,0,0.7)) drop-shadow(0 0 20px rgba(255,102,0,0.5));
             animation: glowPulse 2s ease-in-out infinite;
         }
         
@@ -640,7 +645,7 @@
         .project-card {
             background: rgba(0,0,0,0.8);
             border: 4px solid #ff6600;
-            box-shadow: 0 0 20px rgba(255,100,0,0.4);
+            box-shadow: 0 0 15px rgba(255,100,0,0.3);
             transition: all 0.3s;
             display: flex;
             flex-direction: column;
@@ -649,7 +654,7 @@
         }
         .project-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 0 35px rgba(255,136,0,0.7);
+            box-shadow: 0 0 30px rgba(255,136,0,0.5);
             border-color: #ffaa00;
         }
         .project-image {
@@ -720,13 +725,24 @@
             background: #ff6600;
             color: #000;
             border-color: #fff;
-            box-shadow: 0 0 20px rgba(255,136,0,0.8);
+            box-shadow: 0 0 15px rgba(255,136,0,0.6);
         }
         .btn.disabled { 
             opacity: 0.3; 
             pointer-events: none; 
             border-color: #555; 
             color: #555; 
+        }
+        .btn.cv-btn {
+            border-color: #00ff88;
+            color: #00ff88;
+            margin-top: 0.8rem;
+        }
+        .btn.cv-btn:hover {
+            background: #00ff88;
+            color: #000;
+            border-color: #fff;
+            box-shadow: 0 0 15px rgba(0,255,136,0.6);
         }
 
         #judgement {
@@ -759,7 +775,7 @@
             letter-spacing: 6px;
         }
         .judgement-header .typewriter-container {
-            filter: drop-shadow(0 0 15px #ffaa00) drop-shadow(0 0 35px #ff6600);
+            filter: drop-shadow(0 0 12px rgba(255,170,0,0.7)) drop-shadow(0 0 30px rgba(255,102,0,0.5));
             animation: glowPulse 2s ease-in-out infinite;
         }
         
@@ -775,7 +791,7 @@
         .cert-card {
             background: rgba(0,0,0,0.8);
             border: 4px solid #b89b40;
-            box-shadow: 0 0 20px rgba(200,170,0,0.3);
+            box-shadow: 0 0 15px rgba(200,170,0,0.2);
             transition: all 0.3s;
             display: flex;
             flex-direction: column;
@@ -784,7 +800,7 @@
         }
         .cert-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 0 35px rgba(255,215,0,0.6);
+            box-shadow: 0 0 30px rgba(255,215,0,0.4);
             border-color: #ffd700;
         }
         .cert-card .project-image { 
@@ -807,7 +823,7 @@
             height: 60px;
             border: 3px solid #8a7ab0;
             background: #1a1028;
-            box-shadow: inset 0 0 15px #000, 0 0 20px #b39ddb;
+            box-shadow: inset 0 0 12px #000, 0 0 15px rgba(179,157,219,0.4);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -823,7 +839,7 @@
             letter-spacing: 3px;
         }
         .newhome-header .typewriter-container {
-            filter: drop-shadow(0 0 10px #b09cd0) drop-shadow(0 0 20px rgba(176,156,208,0.5));
+            filter: drop-shadow(0 0 8px rgba(176,156,208,0.6)) drop-shadow(0 0 16px rgba(176,156,208,0.3));
         }
         .newhome-sub { 
             font-size: clamp(0.5rem, 1.5vw, 0.75rem);
@@ -837,12 +853,12 @@
             max-width: min(500px, 95vw);
             width: 100%;
             text-align: center;
-            box-shadow: 0 0 25px rgba(106,79,138,0.5);
+            box-shadow: 0 0 20px rgba(106,79,138,0.4);
             transition: transform 0.3s, box-shadow 0.3s;
         }
         .contact-card:hover {
             transform: translateY(-3px);
-            box-shadow: 0 0 40px rgba(138,111,176,0.7);
+            box-shadow: 0 0 35px rgba(138,111,176,0.5);
         }
         .contact-item {
             font-size: clamp(0.4rem, 1.2vw, 0.6rem);
@@ -872,7 +888,7 @@
         .contact-value a:hover { 
             color: #ffe68f; 
             border-bottom-color: #ffe68f;
-            filter: drop-shadow(0 0 5px #ffe68f);
+            filter: drop-shadow(0 0 4px rgba(255,230,143,0.6));
         }
 
         @media (max-width: 600px) {
@@ -958,6 +974,7 @@
         <h1 class="name">Mario Saber</h1>
         <p class="title">Junior ML Engineer & Backend Developer</p>
         <div class="dialogue-box">
+            <span class="heart-sprite"><img src="heart.png" alt="❤️"></span>
             * I'm Mario Saber, a Computer Science & AI student at Cairo University and an aspiring Machine Learning Engineer & Backend Developer. I enjoy building practical projects—from web apps and ML models to low-level simulators like CPU architecture tools. I've worked on projects such as a Recipe Finder and a Mini-Photoshop app while developing skills in Python, C++, Django, SQL, Linux, and AI through programs like the Microsoft and Huawei Linux Training. I value teamwork, problem-solving, and continuous learning.
         </div>
     </section>
@@ -1042,6 +1059,7 @@
                 <span class="contact-label">📍 Location</span>
                 <span class="contact-value">Cairo, Egypt</span>
             </div>
+            <a href="My_CV.pdf" download="My_CV.pdf" class="btn cv-btn">📄 Download CV</a>
         </div>
     </section>
 
@@ -1128,9 +1146,7 @@
                         loadingScreen.classList.add('hidden');
                         const bgMusic = document.getElementById('bgMusic');
                         bgMusic.volume = 0.3;
-                        bgMusic.play().catch(() => {
-                            console.log('🎵 Click anywhere to start music');
-                        });
+                        bgMusic.play().catch(() => {});
                         updateMusicButton(false);
                     }, 800);
                 }
@@ -1195,7 +1211,7 @@
                 
                 if (clickCount === 5) {
                     secretStar.style.color = '#ff0000';
-                    secretStar.style.filter = 'drop-shadow(0 0 30px #ff0000)';
+                    secretStar.style.filter = 'drop-shadow(0 0 25px #ff0000)';
                     
                     for (let i = 0; i < 20; i++) {
                         setTimeout(() => {
@@ -1220,7 +1236,7 @@
                         window.open('https://www.facebook.com/mario.saber.226288', '_blank');
                         clickCount = 0;
                         secretStar.style.color = '#fff700';
-                        secretStar.style.filter = 'drop-shadow(0 0 15px #fff700) drop-shadow(0 0 30px #ffaa00)';
+                        secretStar.style.filter = 'drop-shadow(0 0 12px rgba(255,247,0,0.7)) drop-shadow(0 0 25px rgba(255,170,0,0.5))';
                     }, 1000);
                 }
                 
@@ -1253,7 +1269,7 @@
                     top: 0,
                     behavior: 'smooth'
                 });
-                backToTop.style.boxShadow = '0 0 30px #ffd700';
+                backToTop.style.boxShadow = '0 0 25px #ffd700';
                 setTimeout(() => {
                     backToTop.style.boxShadow = '';
                 }, 300);
@@ -1534,8 +1550,6 @@
                 `;
                 certsContainer.appendChild(card);
             });
-
-            console.log('⭐ Portfolio complete! Stay determined!');
         })();
     </script>
 </body>
